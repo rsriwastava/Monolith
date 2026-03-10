@@ -1,0 +1,63 @@
+server:
+  port: 8080
+
+spring:
+  aop:
+    proxy-target-class: true
+  application:
+    name: quant-lab-core
+  mail:
+    host: smtp.example.com
+    port: 587
+    username: DUMMY_USER
+    password: DUMMY_PASSWORD
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: ayuschpratyush
+    password:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        default_schema: public
+        jdbc:
+          batch_size: 500
+          order_inserts: true
+          order_updates: true
+    show-sql: false
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+jwt:
+  secret: YXdzZWRydGYneWd1aGk4n29peXQ3ODY4cjVlZDU3Njh0Nzk4eTB1LTkwLS09
+  expiration: 86400
+
+# Legacy application endpoints required by the auth & scheduler logic
+auth:
+  server:
+    url: http://localhost:8080
+
+scheduler:
+  timezone: Asia/Kolkata
+
+# App and API configuration
+appKey: "DUMMY_APP_KEY"
+secretKey: "DUMMY_SECRET_KEY"
+
+# Trade/Broker Routing configuration
+non_cug_url: "http://non-cug-url"
+cug_url: "http://cug-url"
+checkMargin: "/checkMargin"
+placeOrder: "/placeOrder"
+modifyOrder: "/modifyOrder"
+position: "/position"
+balance: "/balance"
+orderBook: "/orderBook"
+
+# WebSockets
+non_cug_socket_url: "ws://non-cug-socket"
+cug_socket_url: "ws://cug-socket"

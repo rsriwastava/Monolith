@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: 20250203-01-change-token-otp-size
+      author: mahirkhan
+      changes:
+        - modifyDataType:
+            tableName: user_auth_constants
+            columnName: token
+            newDataType: VARCHAR(1024)
+        - modifyDataType:
+            tableName: user_auth_constants
+            columnName: otp_session_id
+            newDataType: VARCHAR(1024)
+        - modifyDataType:
+            tableName: user_auth_constants
+            columnName: xts_token
+            newDataType: VARCHAR(1024)

@@ -1,0 +1,8 @@
+target/
+.m2-local/
+*.jar
+startup.log
+backend.pid
+.idea/
+*.iml
+.DS_Store

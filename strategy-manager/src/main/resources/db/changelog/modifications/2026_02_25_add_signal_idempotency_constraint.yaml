@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - changeSet:
+      id: add-signal-one-live-per-strategy-constraint
+      author: quantlab_audit
+      comment: "Idempotency fix: Prevents duplicate LIVE signals per strategy via partial unique index"
+      changes:
+        - sql:
+            sql: >
+              CREATE UNIQUE INDEX IF NOT EXISTS idx_signal_one_live_per_strategy
+              ON signal (strategy_id)
+              WHERE status = 'live';
+            splitStatements: false
+      rollback:
+        - sql:
+            sql: DROP INDEX IF EXISTS idx_signal_one_live_per_strategy;

@@ -1,0 +1,96 @@
+package com.quantlab.core.model;
+
+import lombok.Data;
+
+@Data
+public class OrderDetails {
+
+    private String trToken ;
+    private Boolean cugUser ;
+    private String userSessionID ;
+    private String jSessionID ;
+    private String SignalID;
+    private String TenantID;
+    private Boolean ExitFlag;
+    private String SellOrdersStatus;
+    private String BuyOrderStatus;
+    private Number lotSize;
+    private Number noLots;
+    private Number multiply;
+    private String SignalOrderStatus;
+    private String productAlias;
+    private String userId;
+    private String accountId;
+    private String tradingSymbol;
+    private String exchange;
+    private String transactionType;
+    private String retention;
+    private String priceType;
+    private Number quantity;
+    private Number disclosedQuantity;
+    private String marketProtection;
+    private Number price;
+    private Number triggerPrice;
+    private String productCode;
+    private String dateDays;
+    private String afterMarketOrder;
+    private String positionSquareOffFlag;
+    private Number minimumQuantity;
+    private Number brokerClient;
+    private String naicCode;
+    private String orderSource;
+    private String userTag;
+    private String exchangeAlgoId;
+    private String exchangeAlgoCategory;
+    private String remarks;
+    private String criteriaAttribute;
+    private String uniqueKey;
+    private String channel;
+    private String ipAddress;
+    private String userAgent;
+    private String appInstallId;
+    private String auctionNumber;
+    private String ctclId;
+    private String segment;
+    private String orderUniqueIdentifier;
+    private String tokenNo;
+    private String name;
+    private String orderStatus;
+    private String nestOrderNumber;
+    private Number filledQuantity;
+    private Number unfilledSize;
+    private String orderDuration;
+    private String reportType;
+    private String tokenOrSymbol;
+    private String exchangeOrderId;
+    private String requestId;
+    private Number tradePrice;
+    private String orderGenerationType;
+    private String exchangeTimestamp;
+    private String symorderId;
+    private String tradeId;
+    private String validDate;
+    private String orderCriteria;
+    private String customText;
+    private String orderUserMessage;
+    private String guiOrderId;
+    private String orderInitialStatus;
+    private String availableCash;
+    private String marginUsed;
+    private String orderMargin;
+    private String insufficientFund;
+    private String rejectedReasonMargin;
+    private String messageCode;
+    private String brokerName;
+    private String branchId;
+    private String placeOrderResponse;
+    private String errorMsg;
+    private String socketFlag;
+    private Number orderCount;
+    private Number initialState;
+    private Boolean modifyFlag;
+    private Number modifiedBasePrice;
+    private String rejectedReason;
+}
+
+

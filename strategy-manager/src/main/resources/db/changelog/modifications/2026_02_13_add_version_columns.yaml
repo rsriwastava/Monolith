@@ -1,0 +1,36 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2026-02-13-add-version-columns
+      author: infrastructure-hardening
+      comment: "FIX #32: Add version columns for optimistic locking on Signal, Strategy, StrategyLeg"
+      changes:
+        - addColumn:
+            schemaName: public
+            tableName: signal
+            columns:
+              - column:
+                  name: version
+                  type: bigint
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: true
+        - addColumn:
+            schemaName: public
+            tableName: strategy
+            columns:
+              - column:
+                  name: version
+                  type: bigint
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: true
+        - addColumn:
+            schemaName: public
+            tableName: strategy_leg
+            columns:
+              - column:
+                  name: version
+                  type: bigint
+                  defaultValueNumeric: 0
+                  constraints:
+                    nullable: true
